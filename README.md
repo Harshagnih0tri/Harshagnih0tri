@@ -14,7 +14,9 @@ I use this one for my own job search. [Code](https://github.com/Harshagnih0tri/j
 
 <a href="https://github.com/Harshagnih0tri/growthx-backend"><img src="growthx.svg" width="100%" alt="GrowthX: a habit tracker with an AI assistant that answers from your own goals and files. FastAPI, Postgres, RAG, Flutter." /></a>
 
-[Live app](https://growthxhabittracker.netlify.app/) · [API docs](https://growthx-backend-2ihu.onrender.com/docs) · [Backend code](https://github.com/Harshagnih0tri/growthx-backend) · [Flutter code](https://github.com/Harshagnih0tri/GrowthX)
+**[Try the demo, no sign-up](https://harshagnih0tri.github.io/GrowthX/?demo=1)** · [API docs](https://growthx-backend-2ihu.onrender.com/docs) · [Backend code](https://github.com/Harshagnih0tri/growthx-backend) · [Flutter code](https://github.com/Harshagnih0tri/GrowthX)
+
+I tested its RAG with 20 questions. The right text was in the top three results for 14 of them, and for all 20 after I fixed how documents are split. [How I measured it](https://github.com/Harshagnih0tri/growthx-backend/blob/main/evals/README.md)
 
 <a href="https://github.com/Harshagnih0tri/AI-BASED-RESUME-SCREENING-AND-CANDIDATE-CLASSIFICATION"><img src="resume.svg" width="100%" alt="AI Resume Analyzer: upload a resume and it predicts which of 25 job categories it fits best. scikit-learn, TF-IDF, Flask." /></a>
 
