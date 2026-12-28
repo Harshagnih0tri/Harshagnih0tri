@@ -1,8 +1,12 @@
 <img src="hero.svg" width="100%" alt="Harsh Sharma, AI engineer, Python backends. A search query finds its five nearest matches: Job Finder, GrowthX, AI Resume, Traffic Signs and URL Shortener." />
 
-I build Python backends and put AI inside them. The banner shows how retrieval works: a question becomes a point, and the closest matches come back. GrowthX does this with your own documents, and **[my portfolio lets you try it](https://harshagnih0tri.github.io/-harshportfolio/)**.
+<img src="desk.svg" align="right" width="250" alt="Doodle of Harsh working on a laptop with a glass of chai" />
 
-📍 **Bengaluru, can join immediately.** Looking for AI engineer and Python backend roles.
+I build Python backends and put AI inside them. The banner shows how retrieval works: a question becomes a point, and the closest matches come back. GrowthX does this with your own documents.
+
+**[Tell my portfolio what’s broken on your team](https://harshagnih0tri.github.io/-harshportfolio/)**, and it draws the closest system I’ve built.
+
+📍 **Bengaluru, can join immediately.** Looking for forward deployed, AI engineer and Python backend roles.
 
 **[LinkedIn](https://linkedin.com/in/harshsharmaai)** · **[Portfolio](https://harshagnih0tri.github.io/-harshportfolio/)** · **[Email](mailto:agnihotri231104@gmail.com)**
 
