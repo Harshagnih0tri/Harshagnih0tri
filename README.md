@@ -1,6 +1,6 @@
 <img src="hero.svg" width="100%" alt="Harsh Sharma, AI engineer, Python backends. A search query finds its five nearest matches: Job Finder, GrowthX, AI Resume, Traffic Signs and URL Shortener." />
 
-I build Python backends and put AI inside them. The banner shows how retrieval works: a question becomes a point, and the closest matches come back. GrowthX does this with your own documents.
+I build Python backends and put AI inside them. The banner shows how retrieval works: a question becomes a point, and the closest matches come back. GrowthX does this with your own documents, and **[my portfolio lets you try it](https://harshagnih0tri.github.io/-harshportfolio/)**.
 
 📍 **Bengaluru, can join immediately.** Looking for AI engineer and Python backend roles.
 
@@ -10,7 +10,7 @@ I build Python backends and put AI inside them. The banner shows how retrieval w
 
 <a href="https://github.com/Harshagnih0tri/jobfinder"><img src="jobfinder.svg" width="100%" alt="Job Finder: reads job boards every morning, scores each job with an LLM and sends me the best ones. Python, GitHub Actions, Groq." /></a>
 
-I use this one for my own job search. [Code](https://github.com/Harshagnih0tri/jobfinder)
+I use this one for my own job search. In its first ten daily runs it read 1,260 jobs, dropped 838 with plain rules and sent me the best 132. [Code](https://github.com/Harshagnih0tri/jobfinder)
 
 <a href="https://github.com/Harshagnih0tri/growthx-backend"><img src="growthx.svg" width="100%" alt="GrowthX: a habit tracker with an AI assistant that answers from your own goals and files. FastAPI, Postgres, RAG, Flutter." /></a>
 
@@ -20,11 +20,11 @@ I tested its RAG with 20 questions. The right text was in the top three results 
 
 <a href="https://github.com/Harshagnih0tri/AI-BASED-RESUME-SCREENING-AND-CANDIDATE-CLASSIFICATION"><img src="resume.svg" width="100%" alt="AI Resume Analyzer: upload a resume and it predicts which of 25 job categories it fits best. scikit-learn, TF-IDF, Flask." /></a>
 
-[Code](https://github.com/Harshagnih0tri/AI-BASED-RESUME-SCREENING-AND-CANDIDATE-CLASSIFICATION)
+It first scored 99%, because copies of the same resume were in both training and test data. Without the copies it scores 84.4%. [Code](https://github.com/Harshagnih0tri/AI-BASED-RESUME-SCREENING-AND-CANDIDATE-CLASSIFICATION)
 
 <a href="https://github.com/Harshagnih0tri/traffic-sign-recognition"><img src="traffic.svg" width="100%" alt="Traffic Sign Recognition: a CNN that reads 43 kinds of road sign, 96% accurate on 12,630 unseen photos. TensorFlow, Keras Tuner." /></a>
 
-Trained on the GTSRB benchmark and scored on its official test set. [Code](https://github.com/Harshagnih0tri/traffic-sign-recognition)
+96.16% on the official GTSRB test set. Its weak spot is the pedestrian sign, with an F1 of 0.48 on only 60 test photos. [Code](https://github.com/Harshagnih0tri/traffic-sign-recognition)
 
 <a href="https://github.com/Harshagnih0tri/url-shortener"><img src="shortener.svg" width="100%" alt="URL Shortener: short links with expiry, click stats, rate limits, tests and Docker. FastAPI, SQLAlchemy, pytest." /></a>
 
